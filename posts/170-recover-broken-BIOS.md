@@ -1,7 +1,8 @@
----
-title: recover broken BIOS
-date: April 10, 2012
----
++++
+title = "recover broken BIOS"
+date = "April 10, 2012"
+tags = ["bios", "recovery", "floppy"]
++++
 
 Расскажу как я умудрился запороть :) и героически восстановить `BIOS`
 на старой материнке `EPOX 8HMMI-A` 2005 года выпуска.
