@@ -1,7 +1,8 @@
----
-title: hackport gets hackage status and profile use depends
-date: February 29, 2012
----
++++
+title = "hackport gets hackage status and profile use depends"
+date = "February 29, 2012"
+tags = ["gentoo", "hackport"]
++++
 
 Недавно снова взялся за
 [`hackport`](https://github.com/gentoo-haskell/hackport). Это прога,
