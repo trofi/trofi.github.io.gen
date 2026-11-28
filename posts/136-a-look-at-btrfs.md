@@ -1,7 +1,8 @@
----
-title: a look at btrfs
-date: March 3, 2011
----
++++
+title = "a look at btrfs"
+date = "March 3, 2011"
+tags = ["btrfs", "bug"]
++++
 
 Решил сегодня посмотреть на [btrfs](http://ru.wikipedia.org/wiki/Btrfs)
 от компании `Oracle`. В статье описано много плюшек, но я ее начал
