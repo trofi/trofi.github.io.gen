@@ -1,7 +1,7 @@
 +++
 title = "unbreaking igepv2"
 date = "July 16, 2011"
-tags = ["arm", "gentoo", "howto"]
+tags = ["arm", "gentoo", "howto", "recovery"]
 +++
 
 Не успел я получить новую `arm` коробку `igepv2`, как тут-же ее сломал :)
