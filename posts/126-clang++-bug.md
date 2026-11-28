@@ -1,7 +1,8 @@
----
-title: clang++ stdcall bug
-date: October 25, 2010
----
++++
+title = "clang++ stdcall bug"
+date = "October 25, 2010"
+tags = ["clang", "bug"]
++++
 
 Наконец-то собрав чудопроект `clang`'ом я отважился его запустить и
 тут-же получил `SIGSEGV`. Отлов самого бага занял у меня почти сутки.
