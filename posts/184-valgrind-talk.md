@@ -1,7 +1,8 @@
----
-title: valgrind talk :]
-date: March 31, 2013
----
++++
+title = "valgrind talk :]"
+date = "March 31, 2013"
+tags = ["valgrind", "talk", "howto"]
++++
 
 Вчера случилось в очередной раз попиарить `valgrind` :)
 
