@@ -1,7 +1,8 @@
----
-title: zurich trip
-date: December 06, 2010
----
++++
+title = "zurich trip"
+date = "December 06, 2010"
+tags = ["travel"]
++++
 
 Случилось мне тут недавно побывать в Европе, а именно в Цюрихе.<!--more-->
 
