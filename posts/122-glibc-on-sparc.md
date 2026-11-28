@@ -1,7 +1,8 @@
----
-title: glibc on sparc
-date: September 25, 2010
----
++++
+title = "glibc on sparc"
+date = "September 25, 2010"
+tags = ["glibc", "bug", "sparc"]
++++
 
 Давно ничего не писал. Недавно решил дополнить таблицу бинарников
 для `ghc-6.12.3`. [Здесь (табличка внизу)](/posts/117-gentoo-haskell-progress-for-two-weeks.html)
