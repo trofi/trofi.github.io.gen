@@ -1,7 +1,8 @@
----
-title: "memcheck: the debugger"
-date: October 21, 2010
----
++++
+title = "memcheck: the debugger"
+date = "October 21, 2010"
+tags = ["valgrind", "howto"]
++++
 
 [`valgrind`](http://valgrind.org) - это подпроект `KDE`, который направлен
 на отлов багов в `С` и `C++` программах. Краткая теория как работает `valgrind`:
