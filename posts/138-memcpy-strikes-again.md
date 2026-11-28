@@ -1,7 +1,8 @@
----
-title: memcpy strikes again
-date: April 16, 2011
----
++++
+title = "memcpy strikes again"
+date = "April 16, 2011"
+tags = ["btrfs", "bug", "linux", "kernel", "howto"]
++++
 
 За последнее время насилия над `btrfs` я умудрился завалить ее до
 `kernel Oops` ненормальное количество раз.
