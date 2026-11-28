@@ -1,7 +1,8 @@
----
-title: canyoucrackit riddle
-date: December 4, 2011
----
++++
+title = "canyoucrackit riddle"
+date = "December 4, 2011"
+tags = ["ctf"]
++++
 
 Вчера на ночь глядя получил от Антоши ссылку на
 [загадку](http://www.canyoucrackit.co.uk/). Обычно я таким даже не
