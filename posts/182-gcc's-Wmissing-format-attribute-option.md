@@ -1,7 +1,8 @@
----
-title: gcc's -Wmissing-format-attribute option
-date: March 12, 2013
----
++++
+title = "gcc's -Wmissing-format-attribute option"
+date = "March 12, 2013"
+tags = ["gcc", "howto"]
++++
 
 Начну сразу с примера. Игрушечний пример выглядит так:
 
