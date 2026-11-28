@@ -1,7 +1,8 @@
----
-title: glibc on ia64 or how relocations bootstrap
-date: Dec 27, 2015
----
++++
+title = "glibc on ia64 or how relocations bootstrap"
+date = "Dec 27, 2015"
+tags = ["ia64", "glibc", "gcc", "bug", "ld", "elf"]
++++
 
 It was a rainy evening on `#gentoo-ia64` and suddenly
 
