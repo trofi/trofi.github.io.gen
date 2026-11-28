@@ -1,7 +1,8 @@
----
-title: gentoo chrootiez in 30 seconds
-date: March 8, 2012
----
++++
+title = "gentoo chrootiez in 30 seconds"
+date = "March 8, 2012"
+tags = ["gentoo", "gentoo-chrootiez", "release", "howto"]
++++
 
 Сегодня получил доступ к `ppc64` коробке. Решил причесать ворох
 хаков в отдельный проект и забросил на [`gihtub` как
@@ -54,4 +55,4 @@ EOF
 
 Готово!
 
-Кровываые детали кроются в двух маленьких скриптах.
+Кровавые детали кроются в двух маленьких скриптах.
