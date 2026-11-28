@@ -1,7 +1,8 @@
----
-title: GHC on m68k
-date: March 12, 2016
----
++++
+title = "GHC on m68k"
+date = "March 12, 2016"
+tags = ["ghc", "bug", "m68k", "howto", "qemu"]
++++
 
 This all started from this [`ghc` bug
 report](https://ghc.haskell.org/trac/ghc/ticket/11395).
