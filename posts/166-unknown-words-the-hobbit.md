@@ -1,7 +1,8 @@
----
-title: unknown words (Lord of The Rings)
-date: December 21, 2011
----
++++
+title = "unknown words (Lord of The Rings)"
+date = "December 21, 2011"
+tags = ["TIL"]
++++
 
 Только что дочитал [Lord of The
 Rings](http://en.wikipedia.org/wiki/The_Lord_of_the_Rings).
