@@ -1,7 +1,8 @@
----
-title: sparc relocations
-date: December 19, 2011
----
++++
+title = "sparc relocations"
+date = "December 19, 2011"
+tags = ["sparc", "linux", "kernel", "elf"]
++++
 
 Заметил я как-то однажды в `lkml`
 [письмо](https://lkml.org/lkml/2011/11/12/57) от Rob Landley (больше
