@@ -1,7 +1,8 @@
----
-title: ghc and static linkage
-date: July 16, 2011
----
++++
+title = "ghc and static linkage"
+date = "July 16, 2011"
+tags = ["ghc", "howto", "haskell", "ld"]
++++
 
 `TL;DR` variant:
 
