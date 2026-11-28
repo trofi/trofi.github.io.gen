@@ -1,7 +1,8 @@
----
-title: paludis and crosscompilers (part 2)
-date: December 20, 2011
----
++++
+title = "paludis and crosscompilers (part 2)"
+date = "December 20, 2011"
+tags = ["paludis", "gentoo"]
++++
 
 Я думал, что собирать остальные кросскомпиляторы так же просто, как и
 [`arm`](/posts/127-paludis-and-crosscompilers.html)
