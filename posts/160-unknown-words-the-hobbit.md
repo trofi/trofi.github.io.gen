@@ -1,7 +1,8 @@
----
-title: unknown words (the hobbit)
-date: November 13, 2011
----
++++
+title = "unknown words (the hobbit)"
+date = "November 13, 2011"
+tags = ["TIL"]
++++
 
 А сегодня осилил [The Hobbit](http://en.wikipedia.org/wiki/The_Hobbit).
 
