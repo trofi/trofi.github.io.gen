@@ -1,7 +1,8 @@
----
-title: LD_PRELOAD and multiple libraries
-date: October 8, 2011
----
++++
+title = "LD_PRELOAD and multiple libraries"
+date = "October 8, 2011"
+tags = ["ld", "howto"]
++++
 
 Иногда нужно запустить какую-то конкретную программу так, чтобы одна
 конкретная функция работала в ней не так, как обычно.
