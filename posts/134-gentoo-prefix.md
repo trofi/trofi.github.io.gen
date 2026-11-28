@@ -1,7 +1,8 @@
----
-title: gentoo prefix
-date: February 5, 2011
----
++++
+title = "gentoo prefix"
+date = "February 5, 2011"
+tags = ["gentoo", "bug", "haskell"]
++++
 
 Once upon a time I got a bunch of emails from `gentoo`'s bug tracker
 about `haskell` prefix support:
