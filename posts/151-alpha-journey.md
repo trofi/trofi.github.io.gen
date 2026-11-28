@@ -1,7 +1,8 @@
----
-title: alpha journey
-date: August 11, 2011
----
++++
+title = "alpha journey"
+date = "August 11, 2011"
+tags = ["gentoo", "alpha", "ghc", "bug", "linux", "kernel", "strace"]
++++
 
 Сегодня решил проверить, не починили ли сборку на `ghc` альфе. [Патч
 Саймона](https://github.com/gentoo-haskell/gentoo-haskell/blob/master/dev-lang/ghc/files/ghc-7.2.1-fix-exotic-unreg-builds.patch)
