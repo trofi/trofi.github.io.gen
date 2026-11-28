@@ -1,7 +1,8 @@
----
-title: AP wifi
-date: October 23, 2011
----
++++
+title = "AP wifi"
+date = "October 23, 2011"
+tags = ["gentoo", "wifi", "ath9k", "howto", "hostapd"]
++++
 
 На этой неделе у меня появился очередной девайc: `TP-LINK TL-WN722N`.
 Задача-максимум была поднять его в `Access Point` режиме (`master mode`).
