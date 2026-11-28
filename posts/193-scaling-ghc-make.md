@@ -1,7 +1,8 @@
----
-title: scaling ghc --make
-date: October 1, 2016
----
++++
+title = "scaling ghc --make"
+date = "October 1, 2016"
+tags = ["ghc", "bug"]
++++
 
 ## `Tl;DR`
 
