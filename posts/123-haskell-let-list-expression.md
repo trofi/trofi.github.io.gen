@@ -1,7 +1,8 @@
----
-title: haskell's 'let' list expression
-date: October 14, 2010
----
++++
+title = "haskell's 'let' list expression"
+date = "October 14, 2010"
+tags = ["haskell", "TIL"]
++++
 
 Начал-таки читать [`haskell-2010` report](http://www.haskell.org/definition/haskell2010.pdf)
 и вдруг(!) среди прочего обнаружил, что `list expressions` умеют `let`:
