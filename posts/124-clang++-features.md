@@ -1,7 +1,8 @@
----
-title: clang++ features
-date: October 19, 2010
----
++++
+title = "clang++ features"
+date = "October 19, 2010"
+tags = ["clang", "gcc", "release", "bug", "TIL"]
++++
 
 Недавно тут вышел [`clang-2.8`](http://llvm.org/releases/2.8/docs/ReleaseNotes.html),
 в котором таки пофиксили зарерпорчееный мной
