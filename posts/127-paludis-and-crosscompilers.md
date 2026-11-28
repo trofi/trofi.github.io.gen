@@ -1,7 +1,8 @@
----
-title: paludis and crosscompilers
-date: November 24, 2010
----
++++
+title = "paludis and crosscompilers"
+date = "November 24, 2010"
+tags = ["gentoo", "paludis", "howto"]
++++
 
 Когда-то давным-давно у меня был `Pentium III`. Моей мечтой было собрать на нем ядро
 `linux` для архитектуры `amd64` и попробовать загрузить его в `qemu-system-x86_64`.
