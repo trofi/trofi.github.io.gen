@@ -1,7 +1,8 @@
----
-title: is your code portable?
-date: September 29, 2011
----
++++
+title = "is your code portable?"
+date = "September 29, 2011"
+tags = ["gcc", "howto"]
++++
 
 Когда я пытаюсь разобраться в новом коде - я беру свой любимый
 компилятор и пытаюсь пофиксить (или хотя-бы рассмотреть) большинство
