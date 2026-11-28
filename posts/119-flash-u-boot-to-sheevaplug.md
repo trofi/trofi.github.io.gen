@@ -1,7 +1,8 @@
----
-title: flash u-boot to sheevaplug
-date: August 7, 2010
----
++++
+title = "flash u-boot to sheevaplug"
+date = "August 7, 2010"
+tags = ["arm", "u-boot", "howto"]
++++
 
 Потиху обновляю софт, который стоит на недавно вдруг появившейся у меня
 [Marvell `sheevaplug`](http://en.wikipedia.org/wiki/SheevaPlug).
