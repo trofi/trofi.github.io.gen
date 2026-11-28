@@ -1,7 +1,8 @@
----
-title: fuzzing re2c
-date: December 2, 2016
----
++++
+title = "fuzzing re2c"
+date = "December 2, 2016"
+tags = ["re2c", "fuzz", "howto", "haskell"]
++++
 
 My dearest friend maintains [`re2c`](http://re2c.org/) (The fast `c` lexer
 generator).
