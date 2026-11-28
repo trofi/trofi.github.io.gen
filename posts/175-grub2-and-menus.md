@@ -1,5 +1,5 @@
 +++
-title = grub2 and menus
+title = "grub2 and menus"
 date = "July 28, 2012"
 tags = ["grub", "howto"]
 +++

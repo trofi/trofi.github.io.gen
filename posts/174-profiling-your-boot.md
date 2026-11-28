@@ -1,7 +1,8 @@
----
-title: profiling your boot
-date: July 8, 2012
----
++++
+title = "profiling your boot"
+date = "July 8, 2012"
+tags = ["bootchart", "grub", "howto"]
++++
 
 Как-то недавно выпиливая очередной патч для `btrfs` я наткнулся на
 [сообщение одного
