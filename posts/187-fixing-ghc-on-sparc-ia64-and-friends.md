@@ -1,7 +1,8 @@
----
-title: fixing ghc on sparc ia64 and friends
-date: Sep 13, 2014
----
++++
+title = "fixing ghc on sparc ia64 and friends"
+date = "Sep 13, 2014"
+tags = ["ghc", "bug", "sparc", "ia64"]
++++
 
 The `ghc-7.8.1`
 [release](http://gentoohaskell.wordpress.com/2014/02/08/7-8-1-rc1-gentoo-experience/)
