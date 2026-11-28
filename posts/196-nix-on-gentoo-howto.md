@@ -1,7 +1,8 @@
----
-title: nix on gentoo howto
-date: January 19, 2017
----
++++
+title = "nix on gentoo howto"
+date = "January 19, 2017"
+tags = ["nix", "howto", "gentoo"]
++++
 
 ## TL;DR
 
