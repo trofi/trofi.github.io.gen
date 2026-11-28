@@ -1,7 +1,8 @@
----
-title: c and small ints
-date: December 17, 2010
----
++++
+title = "c and small ints"
+date = "December 17, 2010"
+tags = ["c", "TIL"]
++++
 
 Задал мне сегодня друг веселую задачку:
 
