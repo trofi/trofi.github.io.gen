@@ -1,7 +1,8 @@
----
-title: an unsafeInterleaveIO example
-date: August 10, 2011
----
++++
+title = "an unsafeInterleaveIO example"
+date = "August 10, 2011"
+tags = ["haskell", "howto"]
++++
 
 Этот пост будет про
 [`unsafeInterleaveIO`](http://www.haskell.org/ghc/docs/latest/html/libraries/base/System-IO-Unsafe.html#v:unsafeInterleaveIO).
