@@ -1,7 +1,8 @@
----
-title: "ANNOUNCE: uselex.rb - useless exports extinguisher"
-date: July 7, 2013
----
++++
+title = "ANNOUNCE: uselex.rb - useless exports extinguisher"
+date = "July 7, 2013"
+tags = ["uselex", "release"]
++++
 
 Ladies and gentlemen! Welcome new (tiny) tool to find another kind of
 `C`/`C++` code deficiency: needlessly externally visible symbols. Usage:
