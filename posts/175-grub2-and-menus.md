@@ -1,7 +1,8 @@
----
-title: grub2 and menus
-date: July 28, 2012
----
++++
+title = grub2 and menus
+date = "July 28, 2012"
+tags = ["grub", "howto"]
++++
 
 В предыдущий раз я немного спалился конфигом `bootchartd` для
 `grub2`. Теперь `grub2` загружает большинство моих систем. В этот
