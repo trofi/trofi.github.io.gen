@@ -1,7 +1,8 @@
----
-title: claws-mail filter magic
-date: July 6, 2011
----
++++
+title = "claws-mail filter magic"
+date = "July 6, 2011"
+tags = ["claws-mail", "howto"]
++++
 
 Любой мало-мальски вменяемый почтовый клиент позволяет разделять письма
 по каким-то признакам. Я всё еще юзаю `claws-mail` и до недавнего
