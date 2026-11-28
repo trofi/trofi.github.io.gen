@@ -1,7 +1,8 @@
----
-title: gentoo-haskell progress for two weeks
-date: July 19, 2010
----
++++
+title = "gentoo-haskell progress for two weeks"
+date = "July 19, 2010"
+tags = ["gentoo", "haskell", "ia64", "bug"]
++++
 
 Сегодня закончился мой двухнедельный отпуск. Подведем итоги свершенного:
 
