@@ -1,7 +1,8 @@
----
-title: cvsps gets an update
-date: January 10, 2013
----
++++
+title = "cvsps gets an update"
+date = "January 10, 2013"
+tags = ["cvsps", "bug"]
++++
 
 `TL;DR`:
 
