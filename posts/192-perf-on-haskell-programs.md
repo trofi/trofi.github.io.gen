@@ -1,7 +1,8 @@
----
-title: perf on haskell programs
-date: April 21, 2016
----
++++
+title = "perf on haskell programs"
+date = "April 21, 2016"
+tags = ["ghc", "perf", "dwarf"]
++++
 
 `GHC` 7.10.1 got a new `-g` option to generate debugging information
 in `DWARF` format for compiled `haskell` code.
