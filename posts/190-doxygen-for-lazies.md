@@ -1,7 +1,8 @@
----
-title: doxygen for lazies
-date: February 2, 2016
----
++++
+title = "doxygen for lazies"
+date = "February 2, 2016"
+tags = ["doxygen", "howto"]
++++
 
 ## `TL;DR`
 
@@ -72,7 +73,7 @@ More random examples:
 - clicking at the
   [legend](/posts.data/190-doxy/re2c_docs/graph_legend.html) under any
   graph will decipher arrow colors
-- `\~Output()` destructor has a [nice
+- `~Output()` destructor has a [nice
   call graph](/posts.data/190-doxy/re2c_docs/structre2c_1_1Output.html#a1cc81b46a98f3ada41135bb395df0c55)
 - `re2c::matches` does not call anyone but is called occasionally:
   [its reverse
