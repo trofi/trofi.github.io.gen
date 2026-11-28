@@ -1,7 +1,8 @@
----
-title: turbo boost emerge --sync and cvs up on gentoo-x86
-date: November 17, 2012
----
++++
+title = "turbo boost emerge --sync and cvs up on gentoo-x86"
+date = "November 17, 2012"
+tags = ["seekwatcher", "btrfs", "emerge", "howto"]
++++
 
 I while ago I used `seekwatcher` to find out that `portage` operations
 are seek-bound and better handled by small loop device.
