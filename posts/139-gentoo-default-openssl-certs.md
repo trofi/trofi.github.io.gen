@@ -1,7 +1,8 @@
----
-title: default ssl certificates in gentoo
-date: May 3, 2011
----
++++
+title = "default ssl certificates in gentoo"
+date = "May 3, 2011"
+tags = ["gentoo", "ssl", "howto"]
++++
 
 Некоторые программы в `gentoo` (`apache`, `postfix`) требуют
 наличия более-менее правильных `SSL` сертификатов. Ебилды этих пакетов
