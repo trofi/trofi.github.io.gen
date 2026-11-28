@@ -1,7 +1,8 @@
----
-title: dynamic linking ABI is hard
-date: December 3, 2016
----
++++
+title = "dynamic linking ABI is hard"
+date = "December 3, 2016"
+tags = ["ld", "nettle", "bug"]
++++
 
 Today on `#gentoo-haskell` `Ke` shown an example of subtle ABI breakage.
 `nettle` library exports as part of its API `NULL`-terminated array of
