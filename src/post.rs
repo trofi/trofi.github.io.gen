@@ -137,19 +137,8 @@ impl<'a> PostMangler<'a> {
     }
 }
 
-// extract one of:
-//   "---\n<yaml>\n---\n<md>"
-//   "+++\n<toml>\n+++\n<md>"
-// TODO: drop YAML once all posts are converted
+// handle and parse "+++\n<toml>\n+++\n<md>"
 fn get_header_metadata(header_and_md_str: &str) -> Result<(Metadata, &str)> {
-
-    // yaml
-    if let Some(v) = header_and_md_str.strip_prefix("---\n") {
-        if let Some((yaml, md_str)) = v.split_once("---\n") {
-            return Ok((yaml_serde::from_str(yaml)?, md_str));
-        }
-    }
-
     // toml
     if let Some(v) = header_and_md_str.strip_prefix("+++\n") {
         if let Some((toml, md_str)) = v.split_once("+++\n") {

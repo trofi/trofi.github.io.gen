@@ -1,6 +1,6 @@
----
-title: home
----
++++
+title = "home"
++++
 
 Welcome, internet wanderer!
 

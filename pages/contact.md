@@ -1,6 +1,6 @@
----
-title: contact
----
++++
+title = "contact"
++++
 
 If you have noticed an error or just want to say a word you are welcome!
 
