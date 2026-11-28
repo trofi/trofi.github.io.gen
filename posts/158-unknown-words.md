@@ -1,7 +1,8 @@
----
-title: unknown words (silmarillion)
-date: November 5, 2011
----
++++
+title = "unknown words (silmarillion)"
+date = "November 5, 2011"
+tags = ["TIL"]
++++
 
 Сегодня прочитал
 [`Silmarillion`](http://en.wikipedia.org/wiki/The_Silmarillion).
