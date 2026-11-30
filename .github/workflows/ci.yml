@@ -15,7 +15,7 @@ jobs:
     if: github.repository_owner == 'trofi'
     steps:
     - uses: actions/checkout@v7
-    - uses: cachix/install-nix-action@v31
+    - uses: cachix/install-nix-action@v32
     - run: |
         nix develop --no-write-lock-file --command -- cargo test --release
         nix develop --no-write-lock-file --command -- cargo  run --release
