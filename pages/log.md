@@ -6,6 +6,8 @@ These are notable or amusing bugs and patches I dealt with in the past.
 
 ## 2026
 
+6 Dec: `fj` [crash on `user activity`](https://codeberg.org/forgejo-contrib/forgejo-cli/pulls/796)
+
 12 June: `cvise` [unstable tarball](https://github.com/marxin/cvise/pull/506)
 
 23 May: `ferron` [`CONNECT` ACL handling bug](https://github.com/ferronweb/ferron/issues/714)
