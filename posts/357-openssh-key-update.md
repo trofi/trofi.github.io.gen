@@ -24,12 +24,10 @@ Below I wrote a bit about a few hacks I do to manage `openssh` keys.
 
 My first key was an `RSA-1024` key I did in 2005 when I stared using
 `linux`. Then I switched to a `DSA-1024` in 2009 when Gentoo project
-required me to provide some `openssh` keys.
-A bit later I was asked to switch my Gentoo key from `DSA-1024` to
-something more secure. I forgot the details, but I vaguely remember
-asking `crypto@gentoo.org` to update the documentation on how one gets
-the "good" key. I switched to the very slow `RSA-4096` in 2015.
-And about 3 weeks ago (Nov 2026) the internet became full of
+required me to provide some `openssh` keys
+([documentation bug](https://bugs.gentoo.org/379151)). A while after the
+Gentoo guildeline was updated I switched to the very slow `RSA-4096`
+in 2015. And about 3 weeks ago (Nov 2026) the internet became full of
 speculations about `ECDSA` and `RSA` long-term viability.
 I thought of refreshing my key from `RSA-4096` and used `ssh-keygen`
 defaults. I got `ED25519` key. Having uploaded it everywhere I found out
