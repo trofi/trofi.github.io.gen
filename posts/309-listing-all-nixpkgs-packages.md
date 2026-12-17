@@ -852,6 +852,15 @@ But even with such a limited lister I managed to get to these bugs:
   `mailcap.tests` refers to a renamed attribute.
 - [`PR#581527`](https://github.com/NixOS/nixpkgs/pull/581527):
   `nginxModules.lua` refers to a renamed attribute.
+- [`PR#603966`](https://github.com/NixOS/nixpkgs/pull/603966):
+  `coq.rocqPackages.metalib` referred to `src` string as an attribute
+  set.
+- [`PR#603970`](https://github.com/NixOS/nixpkgs/pull/603970):
+  `coq.rocqPackages.serapi.src` referred to a nonexistent attribute
+  entry.
+- [`PR#603974`](https://github.com/NixOS/nixpkgs/pull/603974):
+  `coq.rocqPackages.vcfloat` referred to `src` string as an attribute
+  set.
 
 Note: It's not the full list of required fixes. For more complex cases I
 filed a few bugs to get maintainers' help:
