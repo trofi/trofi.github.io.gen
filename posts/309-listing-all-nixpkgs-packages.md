@@ -867,6 +867,8 @@ But even with such a limited lister I managed to get to these bugs:
 - [`PR#604591`](https://github.com/NixOS/nixpkgs/pull/604591):
   `python3Packages.msgspec` referred incorrectly to `passthru`
   attributes.
+- [`PR#604600`](https://github.com/NixOS/nixpkgs/pull/604600)
+  `python3Packages.sshfs` deferred to deleted attribute.
 
 Note: It's not the full list of required fixes. For more complex cases I
 filed a few bugs to get maintainers' help:
