@@ -872,6 +872,8 @@ But even with such a limited lister I managed to get to these bugs:
 - [`PR#604790`](https://github.com/NixOS/nixpkgs/pull/604790):
   `pypy3Packages.tkinter-gl` relied on `tkinter` that does not exist on
   `pypy3`.
+- [`PR#604797`](https://github.com/NixOS/nixpkgs/pull/604797):
+  `shishi.tests` refers to the unavailable `sharedLibrary` attribute.
 
 Note: It's not the full list of required fixes. For more complex cases I
 filed a few bugs to get maintainers' help:
