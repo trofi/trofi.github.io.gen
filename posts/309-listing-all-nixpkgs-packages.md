@@ -861,9 +861,12 @@ But even with such a limited lister I managed to get to these bugs:
 - [`PR#603974`](https://github.com/NixOS/nixpkgs/pull/603974):
   `coq.rocqPackages.vcfloat` referred to `src` string as an attribute
   set.
-= [`PR#603985`](https://github.com/NixOS/nixpkgs/pull/603985):
+- [`PR#603985`](https://github.com/NixOS/nixpkgs/pull/603985):
   `hercules-ci-agent` constructed test with a missing `fsType`
   filesystem type.
+- [`PR#604591`](https://github.com/NixOS/nixpkgs/pull/604591):
+  `python3Packages.msgspec` referred incorrectly to `passthru`
+  attributes.
 
 Note: It's not the full list of required fixes. For more complex cases I
 filed a few bugs to get maintainers' help:
