@@ -867,8 +867,11 @@ But even with such a limited lister I managed to get to these bugs:
 - [`PR#604591`](https://github.com/NixOS/nixpkgs/pull/604591):
   `python3Packages.msgspec` referred incorrectly to `passthru`
   attributes.
-- [`PR#604600`](https://github.com/NixOS/nixpkgs/pull/604600)
+- [`PR#604600`](https://github.com/NixOS/nixpkgs/pull/604600):
   `python3Packages.sshfs` deferred to deleted attribute.
+- [`PR#604790`](https://github.com/NixOS/nixpkgs/pull/604790):
+  `pypy3Packages.tkinter-gl` relied on `tkinter` that does not exist on
+  `pypy3`.
 
 Note: It's not the full list of required fixes. For more complex cases I
 filed a few bugs to get maintainers' help:
