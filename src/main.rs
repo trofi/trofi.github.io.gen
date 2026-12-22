@@ -79,7 +79,7 @@ fn main() -> Result<()> {
         }
 
         let url = format!("{}/{}", o.root, op.to_str().expect("unencodable str"));
-        let post = template::render_page(&r.md_html, &r.metadata);
+        let post = template::render_page(r.md_html, &r.metadata);
         let rpost = crate::rewrite::relativize_html(&post, &url)?;
 
         store.store_file(op.to_str().expect("unencodable str"), rpost.as_bytes())?;
@@ -142,7 +142,7 @@ fn main() -> Result<()> {
             tags: None,
         };
 
-        let post = template::render_page(&html, &metadata);
+        let post = template::render_page(html, &metadata);
         let rpost = crate::rewrite::relativize_html(&post, &format!("{}/blog.html", o.root))?;
 
         store.store_file("blog.html", rpost.as_bytes())?;

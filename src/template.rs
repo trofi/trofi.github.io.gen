@@ -1,6 +1,6 @@
-pub(crate) fn render_page(html: &str, meta: &crate::post::Metadata) -> String {
+pub(crate) fn render_page(html: String, meta: &crate::post::Metadata) -> String {
     maud::html! {
-        (maud::PreEscaped("<!doctype html>"))
+        (maud::Html::from_already_escaped_const("<!doctype html>"))
         html lang="en" {
         head {
             meta charset="utf-8";
@@ -44,7 +44,9 @@ pub(crate) fn render_page(html: &str, meta: &crate::post::Metadata) -> String {
                         }
                     }
                 }
-                (maud::PreEscaped(html))
+                // XSS-SAFETY: the input is rendered markdown in this
+                // repository.
+                (maud::Html::from_already_escaped(html))
             }
         }
         }
