@@ -6,6 +6,8 @@ These are notable or amusing bugs and patches I dealt with in the past.
 
 ## 2026
 
+24 Dec: `gixy-next` [refused `tunnel_pass` under `location/if`](https://github.com/MegaManSec/Gixy-Next/pull/256)
+
 6 Dec: `fj` [crash on `user activity`](https://codeberg.org/forgejo-contrib/forgejo-cli/pulls/796)
 
 12 June: `cvise` [unstable tarball](https://github.com/marxin/cvise/pull/506)
