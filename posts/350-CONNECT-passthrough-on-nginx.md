@@ -56,9 +56,10 @@ To get `CONNECT` for a limited set of targets it's a matter of adding
 ```diff
 --- before.conf
 +++ after.conf
-@@ -1,16 +1,25 @@
+@@ -1,16 +1,26 @@
  http {
 +        map "$request_method:$host:$request_port" $allow_connect_host_port {
++                default                 0;
 +                "CONNECT:ssh-server:22" 1;
 +        }
          server {
