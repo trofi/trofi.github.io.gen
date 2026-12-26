@@ -102,7 +102,7 @@ it requires client to connect as `HTTP/1.1` and as a result pass the
 Host ssh-via-http
         Hostname ssh-server
         Port 22
-        ProxyCommand socat - PROXY:http-server:%h:%p,proxyport=80
+        ProxyCommand ~/.ssh/https-tunnel.bash %h %p https-server 443
         ServerAliveInterval 30
 ```
 
